@@ -1,8 +1,13 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.arab_hr.twa",
-        "sha256_cert_fingerprints": ["EF:56:AE:22:5A:9E:4D:6E:26:4C:41:19:F6:47:35:7E:09:2B:B4:73:0E:7E:E2:5E:EF:5C:7B:B4:AA:2C:2E:70"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.arab_hr.twa",
+      "sha256_cert_fingerprints": [
+        "55:88:B6:41:5D:11:85:7C:39:2D:D5:6B:3B:4D:44:17:51:BC:1B:35:59:16:12:34:42:9B:15:E4:AA:3A:08:02",
+        "97:7F:A3:C8:8D:8C:0B:43:43:22:7C:01:BE:B7:3F:E7:6F:06:F6:93:5B:ED:0B:9B:37:F8:2C:04:39:2F:13:6C"
+      ]
+    }
+  }
+]
